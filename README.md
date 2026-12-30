@@ -7,7 +7,7 @@
 </a>
 </p>
 
-I'm a senior software engineer at **Mercado Livre**, in Brazil, and have worked on **Go** backends since 2021. On my own, I created two apps.
+I'm a senior software engineer at **Mercado Livre**, in Brazil, and have been a developer for over 7 years. I focus on **Go** backends, and these days I also work with **Python**. On my own, I created two apps.
 
 ### Kontto
 
@@ -29,7 +29,7 @@ An Android app for tasks and habits. You add what repeats, like changing the she
 
 ### What I've worked with
 
-**Backend:** Go, microservices, PHP, Node.js<br>
+**Backend:** Go, Python, microservices, PHP, Node.js<br>
 **Data and cloud:** MySQL, PostgreSQL, MongoDB, AWS<br>
 **Monitoring:** Datadog, New Relic, Kibana<br>
 **Mobile:** React Native, TypeScript, SQLite
