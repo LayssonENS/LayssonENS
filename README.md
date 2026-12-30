@@ -1,9 +1,11 @@
+<p>
 <a href="https://laysson.dev/en/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./desk-night.png">
     <img src="./desk-day.png" width="100%" alt="A 3D work desk next to the text: Hi, I'm Laysson. laysson.dev">
   </picture>
 </a>
+</p>
 
 I'm a senior software engineer at **Mercado Livre**, in Brazil, and have worked on **Go** backends since 2021. On my own, I created two apps.
 
