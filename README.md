@@ -1,59 +1,39 @@
-# Hi, I'm Laysson Enderson 👋
+<a href="https://laysson.dev/en/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./desk-night.png">
+    <img src="./desk-day.png" width="100%" alt="A 3D work desk next to the text: Hi, I'm Laysson. laysson.dev">
+  </picture>
+</a>
 
-Senior Software Engineer based in Brazil, focused on building scalable backend systems with **Go**.
-
-I currently work at **Mercado Livre**, designing and evolving high-scale services with a strong focus on **microservices, reliability, observability, and code quality**.
-
-Outside of work, I also explore product ideas and mobile development with **React Native**, building small side projects related to routine, productivity, and personal organization.
-
----
-
-## About me
-
-- Backend engineer with solid experience in **Go**, **PHP**, and legacy systems modernization
-- Strong focus on **distributed systems**, **microservices**, and **cloud-based applications**
-- Experience with **AWS**, **MySQL**, **PostgreSQL**, **MongoDB**, and monitoring tools
-- Interested in clean architecture, performance, scalability, and developer experience
-- Currently exploring **React Native** through personal projects
-
----
-
-## Tech Stack
-
-![Go](https://img.shields.io/badge/Go-111827?style=for-the-badge&logo=go&logoColor=00ADD8)
-![AWS](https://img.shields.io/badge/AWS-111827?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E)
-![React Native](https://img.shields.io/badge/React%20Native-111827?style=for-the-badge&logo=react&logoColor=61DAFB)
-
----
-
-## Selected project
+I'm a senior software engineer at **Mercado Livre**, in Brazil, and have worked on **Go** backends since 2021. On my own, I created two apps.
 
 ### Kontto
 
-[Website](https://kontto.com.br) · [Google Play](https://play.google.com/store/apps/details?id=com.finapp.app)
+A personal finance app for Android, iPhone and the browser, with 30k+ downloads and a 4.8 rating on both stores.
 
-**Kontto** is an independent personal project shipped as a real Android product: local-first, offline by design, with no account, no backend, and no telemetry. It combines **React Native**, **Expo**, and **SQLite** with practical finance workflows such as accounts, credit cards, budgets, recurring transactions, reports, backups, CSV import, receipt OCR, and Android bank notification capture.
+I wanted to organize my accounts and cards, but I wasn't comfortable leaving that data on someone else's service. I built an app for myself and ended up putting it in the stores. Data stays on the device and syncs with end-to-end encryption.
 
-It is a good example of how I like to approach side projects: not just as code experiments, but as complete products with architecture, UX, privacy constraints, production releases, documentation, and long-term maintainability.
+`React Native` `TypeScript` `SQLite` `Go`
 
----
+[Website](https://kontto.com.br/?utm_source=github&utm_medium=perfil) · [Google Play](https://play.google.com/store/apps/details?id=com.finapp.app&referrer=utm_source%3Dgithub%26utm_medium%3Dperfil) · [App Store](https://apps.apple.com/br/app/kontto-financas-pessoais/id6779804042) · [Web version](https://app.kontto.com.br/)
 
-## What I’m working on
+### Ritmo
 
-- Building and improving backend services in **Go**
-- Designing reliable and maintainable microservices
-- Studying software architecture and system design
-- Creating side projects with **React Native**, including **Kontto**, a local-first personal finance app
+An Android app for tasks and habits. You add what repeats, like changing the sheets every 7 days, and it shows you when the time comes. It works offline and without a login.
 
----
+`React Native` `TypeScript` `SQLite`
 
-## Connect with me
+[Google Play](https://play.google.com/store/apps/details?id=com.ritmo.app&referrer=utm_source%3Dgithub%26utm_medium%3Dperfil)
 
-[![Gmail](https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:laysson.ens@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/laysson-enderson)
+### What I've worked with
 
----
+**Backend:** Go, microservices, PHP, Node.js<br>
+**Data and cloud:** MySQL, PostgreSQL, MongoDB, AWS<br>
+**Monitoring:** Datadog, New Relic, Kibana<br>
+**Mobile:** React Native, TypeScript, SQLite
+
+### Contact
+
+[laysson.dev](https://laysson.dev/en/) · [LinkedIn](https://www.linkedin.com/in/laysson-enderson) · [Email](mailto:laysson.ens@gmail.com)
+
+I also speak Spanish.
